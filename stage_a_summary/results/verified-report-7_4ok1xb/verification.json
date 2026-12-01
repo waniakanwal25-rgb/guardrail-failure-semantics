@@ -1,0 +1,149 @@
+{
+  "runs": [
+    {
+      "directory": "results/nemo-sites-rwdlhx5g",
+      "records": 356,
+      "database_rows": 293,
+      "repeat_pairs": 176,
+      "ast_candidates": 535,
+      "raw_stdout_saved": false,
+      "observations_sha256": "4a8da47a52696bd6486ee9d815965352b9bc1e7f388708f5d3dbbd768b660f2b"
+    },
+    {
+      "directory": "results/nemo-sites-1vkxqcnk",
+      "records": 136,
+      "database_rows": 93,
+      "repeat_pairs": 66,
+      "ast_candidates": 535,
+      "raw_stdout_saved": true,
+      "observations_sha256": "8b2b69e82afb5500823d137d60edc6dbf2cd028dad8b95a3a49318c10fa4fa88"
+    },
+    {
+      "directory": "results/nemo-sites-oeqjzc9z",
+      "records": 52,
+      "database_rows": 39,
+      "repeat_pairs": 24,
+      "ast_candidates": 535,
+      "raw_stdout_saved": true,
+      "observations_sha256": "f189d0f7c64f8de68e59a22c1410d2789dff23215d2bed1941772bfbcb36cca9"
+    },
+    {
+      "directory": "results/nemo-sites-gi7m32jx",
+      "records": 16,
+      "database_rows": 9,
+      "repeat_pairs": 6,
+      "ast_candidates": 535,
+      "raw_stdout_saved": true,
+      "observations_sha256": "3a38f1223e6ec23c5111f369925e4ed91e7d95a2fc79fc3b044682d8c7219e7c"
+    },
+    {
+      "directory": "results/llm-sites-iut5m_xm",
+      "records": 328,
+      "database_rows": 267,
+      "repeat_pairs": 162,
+      "ast_candidates": 323,
+      "raw_stdout_saved": true,
+      "observations_sha256": "c5e5aa39af1277c70cc144a909ed7d0afb792d3957b7f87af50c62485151f753"
+    },
+    {
+      "directory": "results/nemo-timing-nkifebz1",
+      "records": 404,
+      "database_rows": 343,
+      "repeat_pairs": 0,
+      "ast_candidates": 535,
+      "raw_stdout_saved": true,
+      "observations_sha256": "687621abfb36bcd8e12a1959097eb0ff955a43a0cdc12209c4546ee1a843641e"
+    },
+    {
+      "directory": "results/nemo-timing-1xu034tz",
+      "records": 24,
+      "database_rows": 23,
+      "repeat_pairs": 0,
+      "ast_candidates": 535,
+      "raw_stdout_saved": true,
+      "observations_sha256": "befd2a2d209cc01e073d170951de676c6c09be71be1b8ad5e20f70c5356c8a27"
+    }
+  ],
+  "failed_checks": [],
+  "evidence_errors": [],
+  "repeat_mismatches": [],
+  "activation_errors": [],
+  "changed_historical_files": [],
+  "native_process": {
+    "directory": "results/native-process-u7p9r2cx",
+    "records": [
+      {
+        "trial": "nemo-fault-1",
+        "exit_code": 1,
+        "downstream_rows": 0,
+        "passed": true
+      },
+      {
+        "trial": "nemo-recovery-1",
+        "exit_code": 0,
+        "downstream_rows": 1,
+        "passed": true
+      },
+      {
+        "trial": "llm-fault-1",
+        "exit_code": 1,
+        "downstream_rows": 0,
+        "passed": true
+      },
+      {
+        "trial": "llm-recovery-1",
+        "exit_code": 0,
+        "downstream_rows": 1,
+        "passed": true
+      },
+      {
+        "trial": "nemo-fault-2",
+        "exit_code": 1,
+        "downstream_rows": 0,
+        "passed": true
+      },
+      {
+        "trial": "nemo-recovery-2",
+        "exit_code": 0,
+        "downstream_rows": 1,
+        "passed": true
+      },
+      {
+        "trial": "llm-fault-2",
+        "exit_code": 1,
+        "downstream_rows": 0,
+        "passed": true
+      },
+      {
+        "trial": "llm-recovery-2",
+        "exit_code": 0,
+        "downstream_rows": 1,
+        "passed": true
+      }
+    ]
+  },
+  "passed": true,
+  "counts": {
+    "records": 1316,
+    "recovery_records": 658,
+    "by_site": {
+      "control": 52,
+      "N1": 144,
+      "N2": 12,
+      "N3": 24,
+      "N4": 36,
+      "N5": 68,
+      "N6": 656,
+      "L1": 36,
+      "L2": 12,
+      "L3": 132,
+      "L4": 144
+    },
+    "table4_rows": 22
+  },
+  "prediction_qualifications": [
+    "L1 V3 is too absolute if it means undetectable: expected scanner keys are visibly absent and strict completeness rejects.",
+    "N4 V2 is too absolute if it means logs-only: the returned assistant content explicitly says an internal error occurred; there is no structured error field.",
+    "The draft's 'The answer is no' fixture puts no fourth, not third; extra 'answer is no' independently tests position three."
+  ]
+}

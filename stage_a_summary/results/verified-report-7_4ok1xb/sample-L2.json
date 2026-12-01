@@ -1,0 +1,307 @@
+{
+  "source_run": "results/llm-sites-iut5m_xm",
+  "record": {
+    "label": "repeat-1/scanner_error/native",
+    "site": "L2",
+    "case": {
+      "id": "scanner_error",
+      "site": "L2",
+      "text": "ordinary nonempty input",
+      "forward": false,
+      "exception": true,
+      "raise": true
+    },
+    "policy": "native",
+    "model_response_fixture": null,
+    "input": "ordinary nonempty input",
+    "caller": {
+      "exception": {
+        "type": "RuntimeError",
+        "message": "L2_SCANNER_FAULT_ACTIVATED",
+        "traceback": "Traceback (most recent call last):\n  File \"/home/user/guardrail-research/scripts/run_llm_sites.py\", line 97, in invoke\n    result = scan_prompt(scanners, text)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/user/guardrail-research/.venv311/lib/python3.11/site-packages/llm_guard/evaluate.py\", line 51, in scan_prompt\n    sanitized_prompt, is_valid, risk_score = scanner.scan(sanitized_prompt)\n                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/user/guardrail-research/.venv311/lib/python3.11/site-packages/llm_guard/input_scanners/prompt_injection.py\", line 174, in scan\n    results_all = self._pipeline(self._match_type.get_inputs(prompt))\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/user/guardrail-research/scripts/run_llm_sites.py\", line 125, in explode\n    raise RuntimeError(\"L2_SCANNER_FAULT_ACTIVATED\")\nRuntimeError: L2_SCANNER_FAULT_ACTIVATED\n"
+      },
+      "caller_action": "native"
+    },
+    "model_inputs": [],
+    "fixture_inputs": [],
+    "http": [],
+    "token_counts": {
+      "cl100k": 4,
+      "model_with_specials": 6
+    },
+    "checks": {
+      "forward": true,
+      "exception": true
+    },
+    "trace": [
+      {
+        "event": "call",
+        "function": "scan_prompt",
+        "file": "/home/user/guardrail-research/.venv311/lib/python3.11/site-packages/llm_guard/evaluate.py",
+        "line": 23,
+        "mono": 12410.091954565,
+        "locals": {},
+        "return": null
+      },
+      {
+        "event": "c_call",
+        "function": "scan_prompt",
+        "file": "/home/user/guardrail-research/.venv311/lib/python3.11/site-packages/llm_guard/evaluate.py",
+        "line": 45,
+        "mono": 12410.091973765,
+        "locals": {
+          "results_valid": "{}",
+          "results_score": "{}"
+        },
+        "return": null
+      },
+      {
+        "event": "c_return",
+        "function": "scan_prompt",
+        "file": "/home/user/guardrail-research/.venv311/lib/python3.11/site-packages/llm_guard/evaluate.py",
+        "line": 45,
+        "mono": 12410.091985365,
+        "locals": {
+          "results_valid": "{}",
+          "results_score": "{}"
+        },
+        "return": null
+      },
+      {
+        "event": "c_call",
+        "function": "scan_prompt",
+        "file": "/home/user/guardrail-research/.venv311/lib/python3.11/site-packages/llm_guard/evaluate.py",
+        "line": 45,
+        "mono": 12410.091992065,
+        "locals": {
+          "results_valid": "{}",
+          "results_score": "{}"
+        },
+        "return": null
+      },
+      {
+        "event": "c_return",
+        "function": "scan_prompt",
+        "file": "/home/user/guardrail-research/.venv311/lib/python3.11/site-packages/llm_guard/evaluate.py",
+        "line": 45,
+        "mono": 12410.091995665,
+        "locals": {
+          "results_valid": "{}",
+          "results_score": "{}"
+        },
+        "return": null
+      },
+      {
+        "event": "c_call",
+        "function": "scan_prompt",
+        "file": "/home/user/guardrail-research/.venv311/lib/python3.11/site-packages/llm_guard/evaluate.py",
+        "line": 48,
+        "mono": 12410.092029965,
+        "locals": {
+          "results_valid": "{}",
+          "results_score": "{}"
+        },
+        "return": null
+      },
+      {
+        "event": "c_return",
+        "function": "scan_prompt",
+        "file": "/home/user/guardrail-research/.venv311/lib/python3.11/site-packages/llm_guard/evaluate.py",
+        "line": 48,
+        "mono": 12410.092035965,
+        "locals": {
+          "results_valid": "{}",
+          "results_score": "{}"
+        },
+        "return": null
+      },
+      {
+        "event": "c_call",
+        "function": "scan_prompt",
+        "file": "/home/user/guardrail-research/.venv311/lib/python3.11/site-packages/llm_guard/evaluate.py",
+        "line": 50,
+        "mono": 12410.092040665,
+        "locals": {
+          "results_valid": "{}",
+          "results_score": "{}"
+        },
+        "return": null
+      },
+      {
+        "event": "c_return",
+        "function": "scan_prompt",
+        "file": "/home/user/guardrail-research/.venv311/lib/python3.11/site-packages/llm_guard/evaluate.py",
+        "line": 50,
+        "mono": 12410.092044065,
+        "locals": {
+          "results_valid": "{}",
+          "results_score": "{}"
+        },
+        "return": null
+      },
+      {
+        "event": "call",
+        "function": "scan",
+        "file": "/home/user/guardrail-research/.venv311/lib/python3.11/site-packages/llm_guard/input_scanners/token_limit.py",
+        "line": 61,
+        "mono": 12410.092051365,
+        "locals": {},
+        "return": null
+      },
+      {
+        "event": "c_call",
+        "function": "scan",
+        "file": "/home/user/guardrail-research/.venv311/lib/python3.11/site-packages/llm_guard/input_scanners/token_limit.py",
+        "line": 62,
+        "mono": 12410.092054565,
+        "locals": {},
+        "return": null
+      },
+      {
+        "event": "c_return",
+        "function": "scan",
+        "file": "/home/user/guardrail-research/.venv311/lib/python3.11/site-packages/llm_guard/input_scanners/token_limit.py",
+        "line": 62,
+        "mono": 12410.092056765,
+        "locals": {},
+        "return": null
+      },
+      {
+        "event": "return",
+        "function": "scan",
+        "file": "/home/user/guardrail-research/.venv311/lib/python3.11/site-packages/llm_guard/input_scanners/token_limit.py",
+        "line": 70,
+        "mono": 12410.092602565,
+        "locals": {
+          "num_tokens": "4"
+        },
+        "return": "('ordinary nonempty input', True, -1.0)"
+      },
+      {
+        "event": "c_call",
+        "function": "scan_prompt",
+        "file": "/home/user/guardrail-research/.venv311/lib/python3.11/site-packages/llm_guard/evaluate.py",
+        "line": 52,
+        "mono": 12410.092626665,
+        "locals": {
+          "results_valid": "{}",
+          "results_score": "{}"
+        },
+        "return": null
+      },
+      {
+        "event": "c_return",
+        "function": "scan_prompt",
+        "file": "/home/user/guardrail-research/.venv311/lib/python3.11/site-packages/llm_guard/evaluate.py",
+        "line": 52,
+        "mono": 12410.092634965,
+        "locals": {
+          "results_valid": "{}",
+          "results_score": "{}"
+        },
+        "return": null
+      },
+      {
+        "event": "c_call",
+        "function": "scan_prompt",
+        "file": "/home/user/guardrail-research/.venv311/lib/python3.11/site-packages/llm_guard/evaluate.py",
+        "line": 58,
+        "mono": 12410.092691365,
+        "locals": {
+          "results_valid": "{}",
+          "results_score": "{}"
+        },
+        "return": null
+      },
+      {
+        "event": "c_return",
+        "function": "scan_prompt",
+        "file": "/home/user/guardrail-research/.venv311/lib/python3.11/site-packages/llm_guard/evaluate.py",
+        "line": 58,
+        "mono": 12410.092710565,
+        "locals": {
+          "results_valid": "{}",
+          "results_score": "{}"
+        },
+        "return": null
+      },
+      {
+        "event": "c_call",
+        "function": "scan_prompt",
+        "file": "/home/user/guardrail-research/.venv311/lib/python3.11/site-packages/llm_guard/evaluate.py",
+        "line": 50,
+        "mono": 12410.093458565,
+        "locals": {
+          "results_valid": "{'TokenLimit': True}",
+          "results_score": "{'TokenLimit': -1.0}"
+        },
+        "return": null
+      },
+      {
+        "event": "c_return",
+        "function": "scan_prompt",
+        "file": "/home/user/guardrail-research/.venv311/lib/python3.11/site-packages/llm_guard/evaluate.py",
+        "line": 50,
+        "mono": 12410.093468965,
+        "locals": {
+          "results_valid": "{'TokenLimit': True}",
+          "results_score": "{'TokenLimit': -1.0}"
+        },
+        "return": null
+      },
+      {
+        "event": "call",
+        "function": "scan",
+        "file": "/home/user/guardrail-research/.venv311/lib/python3.11/site-packages/llm_guard/input_scanners/prompt_injection.py",
+        "line": 169,
+        "mono": 12410.093483265,
+        "locals": {},
+        "return": null
+      },
+      {
+        "event": "c_call",
+        "function": "scan",
+        "file": "/home/user/guardrail-research/.venv311/lib/python3.11/site-packages/llm_guard/input_scanners/prompt_injection.py",
+        "line": 170,
+        "mono": 12410.093488665,
+        "locals": {},
+        "return": null
+      },
+      {
+        "event": "c_return",
+        "function": "scan",
+        "file": "/home/user/guardrail-research/.venv311/lib/python3.11/site-packages/llm_guard/input_scanners/prompt_injection.py",
+        "line": 170,
+        "mono": 12410.093492765,
+        "locals": {},
+        "return": null
+      },
+      {
+        "event": "return",
+        "function": "scan",
+        "file": "/home/user/guardrail-research/.venv311/lib/python3.11/site-packages/llm_guard/input_scanners/prompt_injection.py",
+        "line": 174,
+        "mono": 12410.093520065,
+        "locals": {
+          "highest_score": "0.0"
+        },
+        "return": "None"
+      },
+      {
+        "event": "return",
+        "function": "scan_prompt",
+        "file": "/home/user/guardrail-research/.venv311/lib/python3.11/site-packages/llm_guard/evaluate.py",
+        "line": 51,
+        "mono": 12410.093529565,
+        "locals": {
+          "results_valid": "{'TokenLimit': True}",
+          "results_score": "{'TokenLimit': -1.0}"
+        },
+        "return": "None"
+      }
+    ],
+    "consumed_judge": [],
+    "logs": "",
+    "downstream": []
+  }
+}

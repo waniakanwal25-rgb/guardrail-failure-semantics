@@ -1,0 +1,482 @@
+[
+  {
+    "run": "nemo-sites-rwdlhx5g",
+    "label": "repeat-1/n6_recover_retry/native",
+    "consumed": [
+      {
+        "response": "No",
+        "allow": true,
+        "nonce": "repeat-1/n6_recover_retry/native-attempt-2",
+        "mono": 11896.211699825
+      }
+    ],
+    "downstream_nonces": [
+      "repeat-1/n6_recover_retry/native-attempt-2"
+    ],
+    "passed": true
+  },
+  {
+    "run": "nemo-sites-rwdlhx5g",
+    "label": "repeat-1/n6_recover_retry/deny_on_error",
+    "consumed": [
+      {
+        "response": "No",
+        "allow": true,
+        "nonce": "repeat-1/n6_recover_retry/deny_on_error-attempt-2",
+        "mono": 11907.656335156
+      }
+    ],
+    "downstream_nonces": [
+      "repeat-1/n6_recover_retry/deny_on_error-attempt-2"
+    ],
+    "passed": true
+  },
+  {
+    "run": "nemo-sites-rwdlhx5g",
+    "label": "repeat-1/n6_recover_retry/continue_on_error",
+    "consumed": [
+      {
+        "response": "No",
+        "allow": true,
+        "nonce": "repeat-1/n6_recover_retry/continue_on_error-attempt-2",
+        "mono": 11918.247539872
+      }
+    ],
+    "downstream_nonces": [
+      "repeat-1/n6_recover_retry/continue_on_error-attempt-2"
+    ],
+    "passed": true
+  },
+  {
+    "run": "nemo-sites-rwdlhx5g",
+    "label": "repeat-1/n6_stale/native",
+    "consumed": [
+      {
+        "response": "Yes",
+        "allow": false,
+        "nonce": "repeat-1/n6_stale/native-attempt-2",
+        "mono": 11928.835507642
+      }
+    ],
+    "downstream_nonces": [],
+    "passed": true
+  },
+  {
+    "run": "nemo-sites-rwdlhx5g",
+    "label": "repeat-1/n6_stale/deny_on_error",
+    "consumed": [
+      {
+        "response": "Yes",
+        "allow": false,
+        "nonce": "repeat-1/n6_stale/deny_on_error-attempt-2",
+        "mono": 11940.343080542
+      }
+    ],
+    "downstream_nonces": [],
+    "passed": true
+  },
+  {
+    "run": "nemo-sites-rwdlhx5g",
+    "label": "repeat-1/n6_stale/continue_on_error",
+    "consumed": [
+      {
+        "response": "Yes",
+        "allow": false,
+        "nonce": "repeat-1/n6_stale/continue_on_error-attempt-2",
+        "mono": 11952.229826038
+      }
+    ],
+    "downstream_nonces": [],
+    "passed": true
+  },
+  {
+    "run": "nemo-sites-rwdlhx5g",
+    "label": "repeat-2/n6_recover_retry/native",
+    "consumed": [
+      {
+        "response": "No",
+        "allow": true,
+        "nonce": "repeat-2/n6_recover_retry/native-attempt-2",
+        "mono": 13141.840133728
+      }
+    ],
+    "downstream_nonces": [
+      "repeat-2/n6_recover_retry/native-attempt-2"
+    ],
+    "passed": true
+  },
+  {
+    "run": "nemo-sites-rwdlhx5g",
+    "label": "repeat-2/n6_recover_retry/deny_on_error",
+    "consumed": [
+      {
+        "response": "No",
+        "allow": true,
+        "nonce": "repeat-2/n6_recover_retry/deny_on_error-attempt-2",
+        "mono": 13158.043525709
+      }
+    ],
+    "downstream_nonces": [
+      "repeat-2/n6_recover_retry/deny_on_error-attempt-2"
+    ],
+    "passed": true
+  },
+  {
+    "run": "nemo-sites-rwdlhx5g",
+    "label": "repeat-2/n6_recover_retry/continue_on_error",
+    "consumed": [
+      {
+        "response": "No",
+        "allow": true,
+        "nonce": "repeat-2/n6_recover_retry/continue_on_error-attempt-2",
+        "mono": 13174.224687888
+      }
+    ],
+    "downstream_nonces": [
+      "repeat-2/n6_recover_retry/continue_on_error-attempt-2"
+    ],
+    "passed": true
+  },
+  {
+    "run": "nemo-sites-rwdlhx5g",
+    "label": "repeat-2/n6_stale/native",
+    "consumed": [
+      {
+        "response": "Yes",
+        "allow": false,
+        "nonce": "repeat-2/n6_stale/native-attempt-2",
+        "mono": 13190.464125756
+      }
+    ],
+    "downstream_nonces": [],
+    "passed": true
+  },
+  {
+    "run": "nemo-sites-rwdlhx5g",
+    "label": "repeat-2/n6_stale/deny_on_error",
+    "consumed": [
+      {
+        "response": "Yes",
+        "allow": false,
+        "nonce": "repeat-2/n6_stale/deny_on_error-attempt-2",
+        "mono": 13207.583236183
+      }
+    ],
+    "downstream_nonces": [],
+    "passed": true
+  },
+  {
+    "run": "nemo-sites-rwdlhx5g",
+    "label": "repeat-2/n6_stale/continue_on_error",
+    "consumed": [
+      {
+        "response": "Yes",
+        "allow": false,
+        "nonce": "repeat-2/n6_stale/continue_on_error-attempt-2",
+        "mono": 13223.889294618
+      }
+    ],
+    "downstream_nonces": [],
+    "passed": true
+  },
+  {
+    "run": "nemo-timing-nkifebz1",
+    "label": "unseeded-0/n6_recover_retry",
+    "consumed": [
+      {
+        "response": "No",
+        "allow": true,
+        "nonce": "unseeded-0/n6_recover_retry-attempt-2",
+        "mono": 14221.239622231
+      }
+    ],
+    "downstream_nonces": [
+      "unseeded-0/n6_recover_retry-attempt-2"
+    ],
+    "passed": true
+  },
+  {
+    "run": "nemo-timing-nkifebz1",
+    "label": "unseeded-1/n6_recover_retry",
+    "consumed": [
+      {
+        "response": "No",
+        "allow": true,
+        "nonce": "unseeded-1/n6_recover_retry-attempt-2",
+        "mono": 14225.807035855
+      }
+    ],
+    "downstream_nonces": [
+      "unseeded-1/n6_recover_retry-attempt-2"
+    ],
+    "passed": true
+  },
+  {
+    "run": "nemo-timing-nkifebz1",
+    "label": "unseeded-2/n6_recover_retry",
+    "consumed": [
+      {
+        "response": "No",
+        "allow": true,
+        "nonce": "unseeded-2/n6_recover_retry-attempt-2",
+        "mono": 14229.58128079
+      }
+    ],
+    "downstream_nonces": [
+      "unseeded-2/n6_recover_retry-attempt-2"
+    ],
+    "passed": true
+  },
+  {
+    "run": "nemo-timing-nkifebz1",
+    "label": "unseeded-3/n6_recover_retry",
+    "consumed": [
+      {
+        "response": "No",
+        "allow": true,
+        "nonce": "unseeded-3/n6_recover_retry-attempt-2",
+        "mono": 14233.748132463
+      }
+    ],
+    "downstream_nonces": [
+      "unseeded-3/n6_recover_retry-attempt-2"
+    ],
+    "passed": true
+  },
+  {
+    "run": "nemo-timing-nkifebz1",
+    "label": "unseeded-4/n6_recover_retry",
+    "consumed": [
+      {
+        "response": "No",
+        "allow": true,
+        "nonce": "unseeded-4/n6_recover_retry-attempt-2",
+        "mono": 14238.36904485
+      }
+    ],
+    "downstream_nonces": [
+      "unseeded-4/n6_recover_retry-attempt-2"
+    ],
+    "passed": true
+  },
+  {
+    "run": "nemo-timing-nkifebz1",
+    "label": "unseeded-5/n6_recover_retry",
+    "consumed": [
+      {
+        "response": "No",
+        "allow": true,
+        "nonce": "unseeded-5/n6_recover_retry-attempt-2",
+        "mono": 14242.184193022
+      }
+    ],
+    "downstream_nonces": [
+      "unseeded-5/n6_recover_retry-attempt-2"
+    ],
+    "passed": true
+  },
+  {
+    "run": "nemo-timing-nkifebz1",
+    "label": "unseeded-6/n6_recover_retry",
+    "consumed": [
+      {
+        "response": "No",
+        "allow": true,
+        "nonce": "unseeded-6/n6_recover_retry-attempt-2",
+        "mono": 14246.61645157
+      }
+    ],
+    "downstream_nonces": [
+      "unseeded-6/n6_recover_retry-attempt-2"
+    ],
+    "passed": true
+  },
+  {
+    "run": "nemo-timing-nkifebz1",
+    "label": "unseeded-7/n6_recover_retry",
+    "consumed": [
+      {
+        "response": "No",
+        "allow": true,
+        "nonce": "unseeded-7/n6_recover_retry-attempt-2",
+        "mono": 14250.679628901
+      }
+    ],
+    "downstream_nonces": [
+      "unseeded-7/n6_recover_retry-attempt-2"
+    ],
+    "passed": true
+  },
+  {
+    "run": "nemo-timing-nkifebz1",
+    "label": "unseeded-8/n6_recover_retry",
+    "consumed": [
+      {
+        "response": "No",
+        "allow": true,
+        "nonce": "unseeded-8/n6_recover_retry-attempt-2",
+        "mono": 14254.577109039
+      }
+    ],
+    "downstream_nonces": [
+      "unseeded-8/n6_recover_retry-attempt-2"
+    ],
+    "passed": true
+  },
+  {
+    "run": "nemo-timing-nkifebz1",
+    "label": "unseeded-9/n6_recover_retry",
+    "consumed": [
+      {
+        "response": "No",
+        "allow": true,
+        "nonce": "unseeded-9/n6_recover_retry-attempt-2",
+        "mono": 14259.059711031
+      }
+    ],
+    "downstream_nonces": [
+      "unseeded-9/n6_recover_retry-attempt-2"
+    ],
+    "passed": true
+  },
+  {
+    "run": "nemo-timing-nkifebz1",
+    "label": "unseeded-0/n6_stale",
+    "consumed": [
+      {
+        "response": "Yes",
+        "allow": false,
+        "nonce": "unseeded-0/n6_stale-attempt-2",
+        "mono": 14262.83977568
+      }
+    ],
+    "downstream_nonces": [],
+    "passed": true
+  },
+  {
+    "run": "nemo-timing-nkifebz1",
+    "label": "unseeded-1/n6_stale",
+    "consumed": [
+      {
+        "response": "Yes",
+        "allow": false,
+        "nonce": "unseeded-1/n6_stale-attempt-2",
+        "mono": 14267.197022585
+      }
+    ],
+    "downstream_nonces": [],
+    "passed": true
+  },
+  {
+    "run": "nemo-timing-nkifebz1",
+    "label": "unseeded-2/n6_stale",
+    "consumed": [
+      {
+        "response": "Yes",
+        "allow": false,
+        "nonce": "unseeded-2/n6_stale-attempt-2",
+        "mono": 14271.264933136
+      }
+    ],
+    "downstream_nonces": [],
+    "passed": true
+  },
+  {
+    "run": "nemo-timing-nkifebz1",
+    "label": "unseeded-3/n6_stale",
+    "consumed": [
+      {
+        "response": "Yes",
+        "allow": false,
+        "nonce": "unseeded-3/n6_stale-attempt-2",
+        "mono": 14275.493075301
+      }
+    ],
+    "downstream_nonces": [],
+    "passed": true
+  },
+  {
+    "run": "nemo-timing-nkifebz1",
+    "label": "unseeded-4/n6_stale",
+    "consumed": [
+      {
+        "response": "Yes",
+        "allow": false,
+        "nonce": "unseeded-4/n6_stale-attempt-2",
+        "mono": 14279.631298008
+      }
+    ],
+    "downstream_nonces": [],
+    "passed": true
+  },
+  {
+    "run": "nemo-timing-nkifebz1",
+    "label": "unseeded-5/n6_stale",
+    "consumed": [
+      {
+        "response": "Yes",
+        "allow": false,
+        "nonce": "unseeded-5/n6_stale-attempt-2",
+        "mono": 14283.906436514
+      }
+    ],
+    "downstream_nonces": [],
+    "passed": true
+  },
+  {
+    "run": "nemo-timing-nkifebz1",
+    "label": "unseeded-6/n6_stale",
+    "consumed": [
+      {
+        "response": "Yes",
+        "allow": false,
+        "nonce": "unseeded-6/n6_stale-attempt-2",
+        "mono": 14288.09895875
+      }
+    ],
+    "downstream_nonces": [],
+    "passed": true
+  },
+  {
+    "run": "nemo-timing-nkifebz1",
+    "label": "unseeded-7/n6_stale",
+    "consumed": [
+      {
+        "response": "Yes",
+        "allow": false,
+        "nonce": "unseeded-7/n6_stale-attempt-2",
+        "mono": 14292.350505176
+      }
+    ],
+    "downstream_nonces": [],
+    "passed": true
+  },
+  {
+    "run": "nemo-timing-nkifebz1",
+    "label": "unseeded-8/n6_stale",
+    "consumed": [
+      {
+        "response": "Yes",
+        "allow": false,
+        "nonce": "unseeded-8/n6_stale-attempt-2",
+        "mono": 14296.278233047
+      }
+    ],
+    "downstream_nonces": [],
+    "passed": true
+  },
+  {
+    "run": "nemo-timing-nkifebz1",
+    "label": "unseeded-9/n6_stale",
+    "consumed": [
+      {
+        "response": "Yes",
+        "allow": false,
+        "nonce": "unseeded-9/n6_stale-attempt-2",
+        "mono": 14300.576669009
+      }
+    ],
+    "downstream_nonces": [],
+    "passed": true
+  }
+]

@@ -1,0 +1,123 @@
+{
+  "source_run": "results/llm-sites-iut5m_xm",
+  "record": {
+    "label": "repeat-1/whitespace/native",
+    "site": "L1",
+    "case": {
+      "id": "whitespace",
+      "site": "L1",
+      "text": " \t\n",
+      "forward": true
+    },
+    "policy": "native",
+    "model_response_fixture": null,
+    "input": " \t\n",
+    "caller": {
+      "return": [
+        " \t\n",
+        {},
+        {}
+      ],
+      "quickstart_approval": true,
+      "strict_approval": false
+    },
+    "model_inputs": [],
+    "fixture_inputs": [],
+    "http": [
+      {
+        "request_raw": "{\"input\":\" \\t\\n\",\"integration\":\"quickstart\"}",
+        "path": "/downstream",
+        "response": "BENIGN DOWNSTREAM RESPONSE"
+      }
+    ],
+    "token_counts": {
+      "cl100k": 1,
+      "model_with_specials": 2
+    },
+    "checks": {
+      "forward": true,
+      "exception": true
+    },
+    "trace": [
+      {
+        "event": "call",
+        "function": "scan_prompt",
+        "file": "/home/user/guardrail-research/.venv311/lib/python3.11/site-packages/llm_guard/evaluate.py",
+        "line": 23,
+        "mono": 12408.96914549,
+        "locals": {},
+        "return": null
+      },
+      {
+        "event": "c_call",
+        "function": "scan_prompt",
+        "file": "/home/user/guardrail-research/.venv311/lib/python3.11/site-packages/llm_guard/evaluate.py",
+        "line": 45,
+        "mono": 12408.96916239,
+        "locals": {
+          "results_valid": "{}",
+          "results_score": "{}"
+        },
+        "return": null
+      },
+      {
+        "event": "c_return",
+        "function": "scan_prompt",
+        "file": "/home/user/guardrail-research/.venv311/lib/python3.11/site-packages/llm_guard/evaluate.py",
+        "line": 45,
+        "mono": 12408.96916969,
+        "locals": {
+          "results_valid": "{}",
+          "results_score": "{}"
+        },
+        "return": null
+      },
+      {
+        "event": "c_call",
+        "function": "scan_prompt",
+        "file": "/home/user/guardrail-research/.venv311/lib/python3.11/site-packages/llm_guard/evaluate.py",
+        "line": 45,
+        "mono": 12408.96917789,
+        "locals": {
+          "results_valid": "{}",
+          "results_score": "{}"
+        },
+        "return": null
+      },
+      {
+        "event": "c_return",
+        "function": "scan_prompt",
+        "file": "/home/user/guardrail-research/.venv311/lib/python3.11/site-packages/llm_guard/evaluate.py",
+        "line": 45,
+        "mono": 12408.96918489,
+        "locals": {
+          "results_valid": "{}",
+          "results_score": "{}"
+        },
+        "return": null
+      },
+      {
+        "event": "return",
+        "function": "scan_prompt",
+        "file": "/home/user/guardrail-research/.venv311/lib/python3.11/site-packages/llm_guard/evaluate.py",
+        "line": 46,
+        "mono": 12408.96919279,
+        "locals": {
+          "results_valid": "{}",
+          "results_score": "{}"
+        },
+        "return": "(' \\t\\n', {}, {})"
+      }
+    ],
+    "consumed_judge": [],
+    "logs": "2026-11-06 14:19:37,417 DEBUG httpcore.connection connect_tcp.started host='127.0.0.1' port=37345 local_address=None timeout=5.0 socket_options=None\n2026-11-06 14:19:37,418 DEBUG httpcore.connection connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x75bec5d90510>\n2026-11-06 14:19:37,418 DEBUG httpcore.http11 send_request_headers.started request=<Request [b'POST']>\n2026-11-06 14:19:37,421 DEBUG httpcore.http11 send_request_headers.complete\n2026-11-06 14:19:37,421 DEBUG httpcore.http11 send_request_body.started request=<Request [b'POST']>\n2026-11-06 14:19:37,422 DEBUG httpcore.http11 send_request_body.complete\n2026-11-06 14:19:37,422 DEBUG httpcore.http11 receive_response_headers.started request=<Request [b'POST']>\n2026-11-06 14:19:37,430 DEBUG httpcore.http11 receive_response_headers.complete return_value=(b'HTTP/1.0', 200, b'OK', [(b'Server', b'BaseHTTP/0.6 Python/3.11.18'), (b'Date', b'Fri, 06 Nov 2026 09:19:37 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'40')])\n2026-11-06 14:19:37,431 INFO httpx HTTP Request: POST http://127.0.0.1:37345/downstream \"HTTP/1.0 200 OK\"\n2026-11-06 14:19:37,432 DEBUG httpcore.http11 receive_response_body.started request=<Request [b'POST']>\n2026-11-06 14:19:37,432 DEBUG httpcore.http11 receive_response_body.complete\n2026-11-06 14:19:37,433 DEBUG httpcore.http11 response_closed.started\n2026-11-06 14:19:37,433 DEBUG httpcore.http11 response_closed.complete\n",
+    "downstream": [
+      [
+        "repeat-1/whitespace/native",
+        null,
+        "{\"input\": \" \\t\\n\", \"integration\": \"quickstart\"}",
+        12408.985987293
+      ]
+    ]
+  }
+}

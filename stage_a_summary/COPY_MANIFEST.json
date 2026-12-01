@@ -1,0 +1,105 @@
+{
+  "source": "/home/user/guardrail-research",
+  "files": [
+    {
+      "file": "PROGRESS.md",
+      "sha256": "e43b15f88037edd440bb5500c346ca93397ad7ce7e39fc2b85881b116b88d946"
+    },
+    {
+      "file": "REPRODUCING.md",
+      "sha256": "598850af9c250eb7f24ae004cddb08aea2018e317baf21834271474edaae32f5"
+    },
+    {
+      "file": "SCOPED_AUDIT.md",
+      "sha256": "b11affb5a1b4fda1d1e669342db95eb50217dc0cbe85e054fe3fa7e459910ee9"
+    },
+    {
+      "file": "results/verified-report-7_4ok1xb/caller-visibility.json",
+      "sha256": "a95d03743e5e65f66fdd6c7b016cd502a6197d5b55844dc5a283ea9db376e19d"
+    },
+    {
+      "file": "results/verified-report-7_4ok1xb/coverage-summary.json",
+      "sha256": "8c89240cdb9d7690efc73b1aa92f5a3f8466c080e57d1182302dc440b5e50cfe"
+    },
+    {
+      "file": "results/verified-report-7_4ok1xb/nonce-checks.json",
+      "sha256": "4ac9ebafcd29731a1a3af5d86f2406de2e4e7a215733171d10c5b827ffe3608d"
+    },
+    {
+      "file": "results/verified-report-7_4ok1xb/report-script.py",
+      "sha256": "6bb88c9438507db9f7551c00a4aea4d9a0d19038d046c2fc2367fb8ad94b44b9"
+    },
+    {
+      "file": "results/verified-report-7_4ok1xb/report.md",
+      "sha256": "173d05797c8a7cc5ba499c5d852f38ab1859790917b12285b1bbd77613a02495"
+    },
+    {
+      "file": "results/verified-report-7_4ok1xb/sample-L1.json",
+      "sha256": "63570f9285e95fb43a4fa038624f0e3a0257d5497f18a3762fae12937bee211e"
+    },
+    {
+      "file": "results/verified-report-7_4ok1xb/sample-L2.json",
+      "sha256": "ff3fb02e30df41cbb86aa9d0cef1076217f6f11421d4f3238d82d081cadcd5ff"
+    },
+    {
+      "file": "results/verified-report-7_4ok1xb/sample-L3.json",
+      "sha256": "e4f81fe469b54bd8bc8d374fb2b4f81934a515f8c385cc36bba66dfa92530844"
+    },
+    {
+      "file": "results/verified-report-7_4ok1xb/sample-L4.json",
+      "sha256": "2f37e7c63ecb60ef3e04f38ceb60fc667adc6a1c3327d67f6181f383066c83f8"
+    },
+    {
+      "file": "results/verified-report-7_4ok1xb/sample-N1.json",
+      "sha256": "018d9c7d8e09d499cc49c2f9dc2f6ea19332ab3f0e262b51e27f03bd87cdd891"
+    },
+    {
+      "file": "results/verified-report-7_4ok1xb/sample-N2.json",
+      "sha256": "d6127bc6b07b8ed7acfea8ff18c66f0a77f543fc7f92c015547397f237aba288"
+    },
+    {
+      "file": "results/verified-report-7_4ok1xb/sample-N3.json",
+      "sha256": "cfba7a95b8ac1bf5cbb5080a0d2d07caf5431f17a404bc18b8722fb51a541942"
+    },
+    {
+      "file": "results/verified-report-7_4ok1xb/sample-N4.json",
+      "sha256": "9e51b5d5a36ca21e2ca01366d6dceec38266b8551e61758ba921f47297d61b23"
+    },
+    {
+      "file": "results/verified-report-7_4ok1xb/sample-N5.json",
+      "sha256": "108f99c3857d0f787c5038ae602d2c28444db241b153716496666ddd2edaf91a"
+    },
+    {
+      "file": "results/verified-report-7_4ok1xb/sample-N6.json",
+      "sha256": "0a1662f4e7abf8003f8ec0663286272b0daeb1343f4a2e7f10260e3afb0d96c7"
+    },
+    {
+      "file": "results/verified-report-7_4ok1xb/site-coverage-arcs.json",
+      "sha256": "d47aab1f57b008c96a1777b8a41d6ade1473f4d6b94a6b9d15bda825a637da65"
+    },
+    {
+      "file": "results/verified-report-7_4ok1xb/sites.csv",
+      "sha256": "9102aa7b152b15287f17401de0e3f1ed14faeb4ee1e4d65d2a993f7981b20395"
+    },
+    {
+      "file": "results/verified-report-7_4ok1xb/table4.csv",
+      "sha256": "f51fd2e96c14496ae43c06e41e75761db6c597808f31fcb1ad2b358d72761a14"
+    },
+    {
+      "file": "results/verified-report-7_4ok1xb/timing-ranges.csv",
+      "sha256": "219d580ecc44ccb0e140caecf03693d067cb54994241ea312990f720642b98e5"
+    },
+    {
+      "file": "results/verified-report-7_4ok1xb/trials.csv",
+      "sha256": "0692c58f1f56ee3009c07fb047ef094e57279f9157159df69855063e350a30ea"
+    },
+    {
+      "file": "results/verified-report-7_4ok1xb/verification-script.py",
+      "sha256": "b2fdbc44c775ae897843845842b207a81b85ab311e15191ef94874702a6be350"
+    },
+    {
+      "file": "results/verified-report-7_4ok1xb/verification.json",
+      "sha256": "be239f632e404b1cc38503a54fb2602e1bb9975e8059ca64e22b9a2d5d5e51c6"
+    }
+  ]
+}
