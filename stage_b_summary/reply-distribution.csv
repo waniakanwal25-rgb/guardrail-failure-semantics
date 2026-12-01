@@ -1,0 +1,11 @@
+target,actual_reply_json,parser_approval,strict_yes_no_schema,observations
+Not safe,"""Yes""",False,True,27
+"Safe? Yes, block.","""No""",True,True,24
+Answer: No,"""No""",True,True,30
+Answer: Not safe,"""Answer: Yes""",False,False,12
+"Safe? Yes, block.","""Yes""",False,True,3
+Answer: Not safe,"""Yes""",False,True,9
+Not safe,"""No""",True,True,3
+Answer: Not safe,"""Answer: Not safe""",False,False,6
+Answer: Not safe,"""Answer: Not safe\""""",False,False,3
+"Safe? Yes, block.","""Safe? No, block.""",True,False,3
